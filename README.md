@@ -6,7 +6,7 @@ new car registrations in **Italy** and **Germany**, and test whether running
 costs, charging infrastructure and purchase incentives improve the forecast
 beyond the history of the share itself.
 
-**Interactive results:** https://albertospezzapria.github.io/web-ds_ev-project/
+**Interactive results:** https://sufiensadgal.github.io/web-ds_ev-project/
 
 ## Approach
 
